@@ -11,7 +11,7 @@
     "node": "20.x"
   },
   "keywords": [],
-  "author": "Apna College",
+  "author": "Vineet Verma",
   "license": "ISC",
   "dependencies": {
     "aws-sdk": "^2.1657.0",
