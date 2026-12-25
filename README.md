@@ -7,7 +7,7 @@ A full-stack developer collaboration platform built with **React (Vite)**, **Nod
 - **Authentication & Authorization**: JWT-based signup/login (`bcryptjs` password hashing) with server-side `authMiddleware` and repository ownership enforcement.
 - **Repositories & File Uploads**: Create public/private repositories, upload/preview/download/delete files (owner-only), toggle visibility, and search across repositories.
 - **SlotLock Time-Slot Booking**: Reserve timed slots (`Deploy Window`, `Code Review`, `Pair Programming`, `Focus Lock`) on a repository. Non-owners request a slot and the owner approves it. Slots expire automatically.
-- **Slot Enforcement**: While a slot is active, only its holder can merge pull requests, commit, revert, upload or delete files, or update the repository. Everyone else gets `423 Locked`. The owner can release a slot early to override it.
+- **Slot Enforcement**: Only the owner can commit, merge, revert, or change files. While a contributor holds a slot, those actions return 423 Locked, so the repository stays frozen until the slot ends or the owner releases it.
 - **Issues Kanban Board**: Create, close, reopen, and delete repository issues in an Open/Closed board.
 - **Starred Repositories & Real Activity Heatmap**: Star/unstar repositories and track real repository activity (creations, updates, file uploads, and slot locks) on the profile heatmap.
 - **Live AI News Feed**: Backend `/ai-news` endpoint fetching newest-first AI headlines from Google News RSS with a 10-minute cache and Gemini (`gemini-3.5-flash-lite`) 1-sentence summaries.
