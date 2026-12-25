@@ -1,0 +1,134 @@
+.gh-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background-color: var(--bg-header);
+  border-bottom: 1px solid var(--border-default);
+}
+
+.gh-header-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: grid;
+  grid-template-columns: 1fr minmax(240px, 560px) 1fr;
+  align-items: center;
+  gap: 16px;
+}
+
+.gh-header-inner > .gh-brand {
+  justify-self: start;
+}
+
+.gh-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-self: end;
+}
+
+.gh-nav-actions > .gh-nav-btn {
+  flex-shrink: 0;
+}
+
+.gh-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--fg-default);
+  text-decoration: none;
+}
+
+.gh-brand:hover {
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.gh-brand-logo {
+  width: 32px;
+  height: 32px;
+  display: block;
+}
+
+.gh-brand-name {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--fg-default);
+}
+
+.gh-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.gh-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--fg-default);
+  background-color: var(--btn-default-bg);
+  border: 1px solid var(--border-default);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.gh-nav-btn:hover {
+  background-color: var(--btn-default-hover);
+  border-color: #8b949e;
+  text-decoration: none;
+}
+
+.gh-nav-btn-primary {
+  background-color: var(--btn-primary-bg);
+  border-color: rgba(240, 246, 252, 0.1);
+  color: #ffffff;
+}
+
+.gh-nav-btn-primary:hover {
+  background-color: var(--btn-primary-hover);
+  border-color: rgba(240, 246, 252, 0.15);
+}
+
+.gh-plus-icon {
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 600;
+}
+
+.gh-cmd-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 6px 12px;
+  font-size: 13px;
+  color: var(--fg-muted);
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-default);
+  border-radius: 6px;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.gh-cmd-trigger:hover {
+  color: var(--fg-default);
+  border-color: var(--accent-emphasis);
+}
+
+.gh-cmd-trigger kbd {
+  padding: 1px 5px;
+  font-size: 11px;
+  font-family: inherit;
+  color: var(--fg-muted);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 4px;
+}
