@@ -1,6 +1,6 @@
 # SlotLock
 
-A full-stack developer collaboration platform built with **React (Vite)**, **Node.js / Express**, **MongoDB (Mongoose)**, and **Gemini**.
+A full-stack developer collaboration platform built with **React (Vite)**, **Node.js / Express**, **MongoDB (Mongoose)**, and **Gemini**. I started from a tutorial skeleton, then designed and built the slot booking, approvals, locking and CI guard myself.
 
 ## Features
 
