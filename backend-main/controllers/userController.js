@@ -6,7 +6,9 @@ const Repository = require("../models/repoModel");
 const { canViewRepo } = require("../utils/visibility");
 
 async function signup(req, res) {
-  const { username, password, email } = req.body;
+  const username = typeof req.body?.username === "string" ? req.body.username.trim() : "";
+  const email = typeof req.body?.email === "string" ? req.body.email.trim() : "";
+  const password = typeof req.body?.password === "string" ? req.body.password : "";
   try {
     if (!username || !email || !password) {
       return res
@@ -16,7 +18,14 @@ async function signup(req, res) {
 
     const existing = await User.findOne({ $or: [{ username }, { email }] });
     if (existing) {
-      return res.status(400).json({ message: "User already exists!" });
+      if (existing.username === username) {
+        return res
+          .status(409)
+          .json({ message: "Username is already taken. Please choose another one." });
+      }
+      return res
+        .status(409)
+        .json({ message: "An account with this email already exists. Try signing in instead." });
     }
 
     const salt = await bcrypt.genSalt(10);
